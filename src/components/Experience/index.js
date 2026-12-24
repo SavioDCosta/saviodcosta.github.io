@@ -24,7 +24,7 @@ const Experience = () => {
                 <TimeLineSection>
                     <Timeline>
                         {experiences.map((experience, index) => (
-                            <TimelineItem>
+                            <TimelineItem key={experience.id}>
                                 <TimelineSeparator>
                                     <TimelineDot
                                         variant="outlined"

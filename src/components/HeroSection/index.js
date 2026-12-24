@@ -16,8 +16,6 @@ import {
     Image,
 } from "./HeroSectionStyle";
 
-import resume from "../../assets/Savio_DCosta_Resume.pdf";
-
 const HeroSection = () => {
     return (
         <div id="about">
@@ -43,11 +41,11 @@ const HeroSection = () => {
                         </TextLoop>
                         <SubTitle>{bio.description}</SubTitle>
                         <ResumeButton
-                            href={resume}
-                            // download="Savio DCosta Resume"
-                            target="display"
+                            href={bio.resume}
+                            target="_blank"
+                            rel="noopener noreferrer"
                         >
-                            CHECK MY RESUME
+                            CHECK OUT MY RESUME
                         </ResumeButton>
                     </HeroLeftContainer>
                     <HeroRightContainer>

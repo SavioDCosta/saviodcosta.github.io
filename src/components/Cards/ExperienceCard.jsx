@@ -121,7 +121,7 @@ const ExperienceCard = ({ experience }) => {
   return (
     <Card>
         <Top>
-            <Logo src = {experience.img}></Logo>
+            {experience.img && <Logo src={experience.img} alt="" />}
             <Body>
                 <Role>{experience.role}</Role>
                 <Company>{experience.company}</Company>
@@ -136,8 +136,8 @@ const ExperienceCard = ({ experience }) => {
                 <b>Skills</b>
                 <ItemWrapper>
                    {
-                        experience.skills?.map((skill, index) => (
-                            <Skill>• {skill}</Skill>
+                        experience.skills.map((skill) => (
+                            <Skill key={skill}>• {skill}</Skill>
                         ))
                     }
                 </ItemWrapper>

@@ -13,13 +13,13 @@ const Skills = () => {
                 </Description>
                 <SkillsContainer>
                     {skills.map((item) => (
-                        <Skill>
+                        <Skill key={item.title}>
                             <SkillTitle>{item.title}</SkillTitle>
                             <SkillList>
                                 {
-                                    item.skills.map((skill, index) => (
-                                        <SkillItem>
-                                            <SkillImage src = {skill.image} />
+                                    item.skills.map((skill) => (
+                                        <SkillItem key={skill.name}>
+                                            {skill.image && <SkillImage src={skill.image} alt="" />}
                                             {skill.name}
                                         </SkillItem>
                                     ))

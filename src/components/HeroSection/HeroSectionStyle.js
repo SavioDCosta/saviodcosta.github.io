@@ -136,10 +136,11 @@ export const ResumeButton = styled.a`
   -moz-appearance: button;
   appearance: button;
   text-decoration: none;
+  box-sizing: border-box;
   width: 95%;
   max-width: 300px;
   text-align: center;
-  padding: 16px 0;
+  padding: 16px 24px;
   color: ${({ theme }) => theme.white};
   border-radius: 20px;
   cursor: pointer;
@@ -170,7 +171,7 @@ export const ResumeButton = styled.a`
     filter: brightness(1);
   }
   @media only screen and (max-width: 640px) {
-    padding: 12px 0;
+    padding: 12px 16px;
     font-size: 18px;
   }
 `;
